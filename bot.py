@@ -15,6 +15,8 @@ import re
 import asyncio
 import requests
 from telethon import TelegramClient, events
+from dotenv import load_dotenv
+load_dotenv()
 
 # Telegram (tu cuenta de usuario)
 API_ID = int(os.environ["TELEGRAM_API_ID"])
